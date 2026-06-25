@@ -1,0 +1,58 @@
+# --- Executáveis (Binários) ---
+# Ignora arquivos sem extensão (comuns no Linux/macOS)
+# Nota: Se você tiver arquivos importantes sem extensão, 
+# pode ser necessário ajustar esta regra.
+*
+!*/
+!*.*
+!LICENSE
+!README
+!Makefile
+
+# Executáveis específicos de Windows
+*.exe
+*.dll
+
+# --- Pastas de Compilação e Cache ---
+nimcache/
+nimdoc/
+bin/
+# Cache do Nimble (gerenciador de pacotes)
+nimbledeps/
+
+# Pasta Modelos com arquivos .docx
+
+MODELOS
+*.docx
+*.DOCX
+
+# --- Arquivos Temporários de Compilação ---
+# O Nim gera arquivos C antes de compilar para binário
+*.c
+*.h
+*.o
+*.obj
+
+# --- Banco de Dados ---
+# Se você quer que o banco de dados seja local e não vá para o GitHub
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Logs e Ambientes ---
+*.log
+.env
+
+# --- IDEs ---
+.vscode/
+.idea/
+.DS_Store
+
+# TESTES
+
+*teste*
+*TESTE*
+*Teste*
+*testes*
+*TESTES*
+*Testes*
