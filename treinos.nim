@@ -2,7 +2,7 @@ import nigui
 import std/os
 import strutils
 
-let nomeArquivo = "historico_treinos.csv"
+let nomeArquivo = "/home/rodrigo/Gdrive/historico_treinos.csv"
 
 # Procedimento para salvar os dados no formato CSV
 proc salvarTreino(data, dist, tempo, passo, cal, cad: string) =
@@ -131,4 +131,5 @@ btnSalvar.onClick = proc(event: ClickEvent) =
 
 # Exibe a janela e roda o programa
 janela.show()
+
 app.run()
